@@ -5,7 +5,7 @@ stack = []
 text = "".join(random.choices(chars, k=10))
 result = 0
 pairs = {"(": ")", "[": "]", "{": "}"}
-for pos, char in enumerate(text, start=1):
+for pos, char in enumerate(text, start=0):
     if char in ")]}":
         stack.append(char)
     elif char in pairs:
